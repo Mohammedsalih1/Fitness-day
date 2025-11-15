@@ -32,7 +32,7 @@ export default function Footer() {
           <ul className="space-y-4 text-base font-medium">
             <li className="flex items-center justify-center md:justify-start gap-3">
               <MapPin className="w-5 h-5 text-yellow-200" />
-              <span>أمدرمان - كرري - صينية الحلفايا</span>
+              <span>أمدرمان - شارع الوادي - صينية كبري الحلفايا</span>
             </li>
             <li className="flex items-center justify-center md:justify-start gap-3">
               <Phone className="w-5 h-5 text-yellow-200" />
