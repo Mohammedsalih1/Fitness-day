@@ -1,6 +1,13 @@
 @import "tailwindcss";
 
-:root {
+@theme {
+  --bgImg: 'url(./assets/hero-image.png)';
+  --main-color: #ff6d00;
+}
+* {
+  font-family: cairo;
+}
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -17,10 +24,23 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
-body {
+/* body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+} */
+
+.colors {
+  color: #1a1a1a;
+  color: #E53935;
+  color: #ffffff;
+  color: #616161;
+
+  color: #263238;
+  color: #64DD17;
+  color: #f5f5f5;
+  --main-color: #ff6d00;
+  
 }
